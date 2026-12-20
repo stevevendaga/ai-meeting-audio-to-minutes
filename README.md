@@ -1,4 +1,4 @@
-# From meeting audio to minutes
+# AI meeting minutes with Whisper and Llama
 
 Compare Whisper and hosted transcription, then use a quantized Llama model to draft action items from the Whisper transcript.
 
