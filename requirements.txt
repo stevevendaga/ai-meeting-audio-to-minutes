@@ -1,0 +1,9 @@
+accelerate
+bitsandbytes
+huggingface-hub
+jupyterlab
+openai
+python-dotenv
+requests
+torch
+transformers>=4.53,<5
